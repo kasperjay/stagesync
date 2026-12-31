@@ -10,7 +10,7 @@ class ApprovalAutosaveTests(unittest.TestCase):
 const fs = require('fs'), vm = require('vm'), assert = require('assert/strict');
 const html = fs.readFileSync(process.argv[1], 'utf8');
 assert.match(html, /id="edit-artist"[^>]*oninput="handleArtistChange\(\)"/);
-assert.match(html, /id="edit-song"[^>]*oninput="handleSongChange\(\)"/);
+assert.match(html, /id="edit-song"[^>]*oninput="handleSongChange\(\);\s*Controllers\.approve\.searchSongs\(this\.value\)"/);
 const fields = {'edit-artist': {value:'New artist'}, 'edit-song':{value:'New song'}};
 const calls = [];
 const clip = {id:'one',artist:'Old artist',title:'Old song'};

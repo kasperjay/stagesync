@@ -203,3 +203,7 @@ Previously cataloged or screened sources are skipped, including held/rejected
 candidates (retry those explicitly from Screening or a manual source rescan).
 Automatic processing does not overwrite saved identifications. Photos remains an
 optional manual import source. Uploads still require explicitly queued jobs.
+
+## Private Docker deployment
+
+See [deployment instructions](deploy/README.md) for the private authenticated Compose stack.
